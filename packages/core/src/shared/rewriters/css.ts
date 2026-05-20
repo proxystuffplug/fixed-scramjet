@@ -21,9 +21,9 @@ function handleCss(
 	meta?: URLMeta
 ) {
 	// regex from vk6 (https://github.com/ading2210)
-	const urlRegex = /(?i:url)\(['"]?(.+?)['"]?\)/gm;
+	const urlRegex = /url\(['"]?(.+?)['"]?\)/gim;
 	const Atruleregex =
-		/@import\s+((?i:url)\s*?\(.{0,9999}?\)|['"].{0,9999}?['"]|.{0,9999}?)($|\s|;)/gm;
+	        /@import\s+(url\s*?\(.{0,9999}?\)|['"].{0,9999}?['"]|.{0,9999}?)($|\s|;)/gim;
 	css = String(css);
 	css = css.replace(urlRegex, (match, url: string) => {
 		const encodedUrl =
