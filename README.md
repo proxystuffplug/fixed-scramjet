@@ -28,6 +28,12 @@ Some of the popular websites that Scramjet supports include:
 
 ## Development
 
+## I STILL HAVE TO WORK ON THESE BELOW VVV
+Because they changed I think so I need to do stuff, but for now I'm taking a break because the whole demo
+deployed to a url but then the whole page is blank...
+
+Anyway, these are the original steps that probably will NOT work correctly.
+
 ### Dependencies
 
 - Recent versions of `node.js` and `pnpm`
@@ -51,4 +57,4 @@ You can run the Scramjet dev server with the command
 pnpm dev
 ```
 
-The demo page for scramjet should now be running at <http://localhost:4141> and should rebuild upon a file being changed (excluding the rewriter).
+The demo page for scramjet should now be running at <http://localhost:4173> and should rebuild upon a file being changed (excluding the rewriter).
